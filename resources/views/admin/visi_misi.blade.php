@@ -1,0 +1,74 @@
+@extends('layouts.app')
+
+@push('css')
+
+<link rel="stylesheet" href="{{ asset('assets/admin/extensions/simple-datatables/style.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/admin/css/pages/simple-datatables.css') }}">
+@endpush
+
+@section('main')
+<div class="page-heading">
+    <h3>Visi & Misi</h3>
+</div>
+<div class="page-content">
+    <section class="row">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-body">
+                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('header')}}"
+                                role="tab">Header</a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{route('visi_misi')}}"
+                                role="tab">Visi & Misi</a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('embed_link')}}"
+                                role="tab">Embed Link</a>
+                        </li>
+                    </ul>
+                    <div class="tab-content pb-4" id="myTabContent">
+                        <form class="form form-vertical" method="post" action="{{route('visi_misi_proccess')}}" enctype="multipart/form-data">
+                            @csrf
+                            <div class="form-body">
+                                <div class="row">
+                                    <div class="col-12 mb-2 mt-4">
+                                        <label for="">Visi</label>
+                                        <div class="form-group">
+                                            <input type="hidden" name="visi_id" value="{{$visi == null ? '' : $visi->id}}">
+                                            <textarea class="summernote" name="visi" required>
+                                            {{$visi == null ? '' : $visi->visi_misi}}
+                                            </textarea>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12 mb-2">
+                                        <label for="">Misi</label>
+                                        <div class="form-group">
+                                            <input type="hidden" name="misi_id" value="{{$misi == null ? '' : $misi->id}}">
+                                            <textarea class="summernote" name="misi" required>
+                                            {{$misi == null ? '' : $misi->visi_misi}}
+                                            </textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 d-flex justify-content-end">
+                                        <button type="submit" class="btn btn-primary me-1 mb-1">Submit</button>
+                                        <button type="reset" class="btn btn-light-secondary me-1 mb-1">Reset</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+@endsection
+
+@push('js')
+<script src="{{ asset('assets/admin/extensions/simple-datatables/umd/simple-datatables.js') }}"></script>
+<script src="{{ asset('assets/admin/js/pages/simple-datatables.js') }}"></script>
+@endpush
