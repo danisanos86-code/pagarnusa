@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
     <!--====== Title ======-->
-    <title>Kota Hati | Bootstrap 5 Kota Hati Template</title>
+    <title>Kota Hati |  PT Kota Hati Nusantara</title>
 
     <!--====== Favicon Icon ======-->
     <link rel="shortcut icon" href="../assets/images/favicon.svg" type="image/svg" />
@@ -44,9 +44,10 @@
             <div class="row">
                 <div class="col-lg-12">
                     <nav class="navbar navbar-expand-lg">
-                        <a class="navbar-brand" href="index.html">
-                            <img src="assets/images/white-logo.svg" alt="Logo" />
-                        </a>
+                    <a class="navbar-brand" href="index.html" style="color: white; font-size: 2rem; text-decoration: none;">
+    KOTAHATI
+</a>
+
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNine"
                             aria-controls="navbarNine" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="toggler-icon"></span>
@@ -100,11 +101,14 @@
         </div>
         <div class="sidebar-content">
             <div class="sidebar-logo">
-                <a href="index.html"><img src="assets/images/logo.svg" alt="Logo" /></a>
+            <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
+                KOTAHATI
+            </a>
+
             </div>
-            <p class="text">Lorem ipsum dolor sit amet adipisicing elit. Sapiente fuga nisi rerum iusto intro.</p>
+            <p class="text">Komunitas yang diciptakan untuk menginspirasi, berbagi, dan membangun masa depan yang lebih baik bersama PT Kota Hati Nusantara. </p>
             <!-- logo -->
-            <div class="sidebar-menu">
+            <!-- <div class="sidebar-menu">
                 <h5 class="menu-title">Quick Links</h5>
                 <ul>
                     <li><a href="javascript:void(0)">Tentang Kami</a></li>
@@ -112,7 +116,7 @@
                     <li><a href="javascript:void(0)">Latest News</a></li>
                     <li><a href="javascript:void(0)">Contact Us</a></li>
                 </ul>
-            </div>
+            </div> -->
             <!-- menu -->
             <div class="sidebar-social align-items-center justify-content-center">
                 <h5 class="social-title">Follow Us On</h5>
@@ -268,7 +272,7 @@
                 <div class="col-lg-6 col-12">
                     <div class="about-five-content">
                         <h6 class="small-title text-lg">Tentang Kami</h6>
-                        <h2 class="main-title fw-bold">Di bawah naungan PT Kota Hati Nusantara, komunitas Kota Hati hadir untuk menghubungkan individu yang memiliki visi yang sama: menciptakan dampak positif bagi sesama. </h2>
+                        <h2 class="main-title fw-bold">KOTAHATI adalah wadah persaudaraan tanpa membedakan, mewujudkan hiduo bahagia, sehat dan sukses melalui 3 program : </h2>
                         <div class="about-five-tab">
                             <nav>
                                 <div class="nav nav-tabs" id="nav-tab" role="tablist">
@@ -282,16 +286,18 @@
                             </nav>
                             <div class="tab-content" id="nav-tabContent">
                                 <div class="tab-pane fade show active" id="nav-who" role="tabpanel" aria-labelledby="nav-who-tab">
-                                    <p>Memberikan inspirasi melalui sesi motivasi, workshop, dan pembelajaran yang dirancang untuk membantu Anda menemukan potensi terbaik dalam diri.</p>
-                                    <p>Kami ada untuk mendorong Anda melangkah lebih jauh dan lebih percaya diri.</p>
+                                    <p>Memotivasi semua anggota komunitas, untuk mendapatkan informasi bisnis, pendampingan bisnis, informasi pekerjaan, usaha, jeli melihat peluang, dan mampu mengeksekusi peluang menjadi bisnis yang menguntungkan, sehingga bisa meningkatkan kesejahteraan anggota.</p>
+                                    <p>Bentuk kegiatannya seperti pertemuan rutin dan penguatan semangat hidup/motivasi, konsultasi keuangan gratis, mengasah kepekaan mengenali peluang usaha, membangkitkan semangat dan keberanian bergerak, menghadapi resiko, dan kerja keras. Membangun komitmen, tenggung jawab, konsisten, ulet, tahan banting terhadap kesulitan, membangun mental bertarung/bersaing dalam produktifitas, untuk mencapai SUKSES bersama.</p>
                                 </div>
                                 <div class="tab-pane fade" id="nav-vision" role="tabpanel" aria-labelledby="nav-vision-tab">
-                                    <p>Program healing kami membantu Anda mengatasi tekanan emosional dan mental melalui meditasi, terapi kelompok, dan aktivitas yang menenangkan.</p>
-                                    <p>Karena setiap hati berhak untuk sembuh.</p>
+                                    <p>Menyehatkan anggota KOTAHATI baik sehat raga, mental dan spiritual melalui kosultasi fisologis, psikologis, dan supranatural. Pendekatan yang dilakukan baik medis maupun non medis melalui penyembuhan medis dan praktisi spiritual/agama dari semua keyakinan, seperti rukiyah, yoga, meditasi, kebaktian kebangkitan rohani (KKR), dan lain-lain. 
+                                        Agar anggota tetap sehat, KOTAHATI akan mengajak anggotanya untuk menciptakan kejernihan pikiran dan hati agar tetap jernih, sehingga dapat menyembuhkan segala penyakit.
+                                    </p>
+                                    <p>Bentuk kegiatannya seperti pengobatan gratis, terapi, konsultasi Kesehatan, psikologi gratis, menghadirkan  tenaga medis, kyai/ulama, praktisi spiritual dari seluruh keyakinan untuk memberikan keyakinan diri serta optimisme untuk hidup lebih SEHAT.</p>
                                 </div>
                                 <div class="tab-pane fade" id="nav-history" role="tabpanel" aria-labelledby="nav-history-tab">
-                                    <p>Libatkan diri Anda dalam kegiatan yang menyegarkan pikiran, seperti perjalanan alam, acara santai, dan waktu berkualitas dengan komunitas.</p>
-                                    <p>Rasakan keseimbangan baru dalam hidup Anda.</p>
+                                    <p>Anggota diajak menikmati kehidupan dengan kegiatan penyegaran fisik dan pikiran melalui kegiatan bersama seperti olahraga bersama dan rekreasi. Menyegarkan kembali pikiran dan badan yang lelah akibat kerasnya dinamika kehidupan. Untuk menyegarkan kembali pikiran oleh padatnya aktifitas kehidupan dilakukan dengan berbagai kegiatan bersama yang menyenangkan dan menyehatkan.</p>
+                                    <p>RBentuk kegiatannya bisa berupa senam, lari, bersepeda, lomba-lomba olah raga ringan, tamasya, tour, membentuk komunitas sosialita, komunitas manula, Man Balian Lovers, kegiatan social seperti malam amal dan hiburan, donor darah dan kegiatan menyenangkan lainnya, sehingga tercipta rasa BAHAGIA dalam menjalani hidup.</p>
                                 </div>
                             </div>
                         </div>
@@ -340,7 +346,7 @@
             <div class="row justify-content-center">
                 <div class="col-xxl-6 col-xl-7 col-lg-8 col-md-9">
                     <div class="inner-content">
-                        <h2>Bergabunglah dengan Kota Hati <br />Temukan tempat di mana kebersamaan menjadi kekuatan.</h2>
+                        <h2>Temukan tempat di mana kebersamaan menjadi kekuatan.</h2>
                         <p>
                             Rasakan pemulihan yang membangun jiwa.<br />
                             Temui inspirasi untuk terus melangkah. Bersama kami, wujudkan hidup yang lebih berarti. Jadilah bagian dari perjalanan ini.
@@ -365,11 +371,9 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="content">
-                            <h6>latest news</h6>
-                            <h2 class="fw-bold">Latest News & Blog</h2>
+                            <h2 class="fw-bold">Berita Terbaru & Artikel</h2>
                             <p>
-                                There are many variations of passages of Lorem Ipsum available,
-                                but the majority have suffered alteration in some form.
+                                Temukan Berita Terbaru dan Postingan Artikel dari tim Media KOTAHATI di sini.
                             </p>
                         </div>
                     </div>
@@ -456,13 +460,12 @@
                         <div class="row">
                             <div class="col-xl-10 col-lg-8 mx-auto">
                                 <div class="section-title text-center">
-                                    <span> Get in Touch </span>
-                                    <h2>
+                                    <span> Hubungi Kami </span>
+                                    <!-- <h2>
                                         Ready to Get Started
-                                    </h2>
+                                    </h2> -->
                                     <p>
-                                        At vero eos et accusamus et iusto odio dignissimos ducimus
-                                        quiblanditiis praesentium
+                                    Jangan ragu untuk menghubungi kami dan berdiskusi lebih lanjut. 
                                     </p>
                                 </div>
                             </div>
@@ -510,7 +513,7 @@
     <section class="map-section map-style-9">
         <div class="map-container">
             <object style="border:0; height: 500px; width: 100%;"
-                data="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3102.7887109309127!2d-77.44196278417968!3d38.95165507956235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDU3JzA2LjAiTiA3N8KwMjYnMjMuMiJX!5e0!3m2!1sen!2sbd!4v1545420879707"></object>
+                data="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d429319.38706167304!2d116.62805081007679!3d-1.3751066500978355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df11766805d25e7%3A0x8cdd8a380da60cd6!2spantai%20tanjung%20tengah!5e0!3m2!1sen!2sid!4v1734528722260!5m2!1sen!2sid"></object>
         </div>
         </div>
     </section>
@@ -527,47 +530,48 @@
                             <!-- Single Widget -->
                             <div class="footer-widget f-about">
                                 <div class="logo">
-                                    <a href="index.html">
-                                        <img src="assets/images/logo.svg" alt="#" class="img-fluid" />
-                                    </a>
+                                <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
+                                    KOTAHATI
+                                </a>
+
                                 </div>
                                 <p>
                                     Making the world a better place through constructing elegant
                                     hierarchies.
                                 </p>
                                 <p class="copyright-text">
-                                    <span>© 2024 Ayro UI.</span>Designed and Developed by
-                                    <a href="javascript:void(0)" rel="nofollow"> Ayro UI </a>
-                                </p>
+                                        <span>© 2024 KOTAHATI.</span>Designed and Developed by
+                                        <a href="javascript:void(0)" rel="nofollow"> CV Jayla Tech </a>
+                                    </p>
                             </div>
                             <!-- End Single Widget -->
                         </div>
                         <div class="col-lg-2 col-md-6 col-12">
-                            <!-- Single Widget -->
-                            <div class="footer-widget f-link">
-                                <h5>Solutions</h5>
-                                <ul>
-                                    <li><a href="javascript:void(0)">Marketing</a></li>
-                                    <li><a href="javascript:void(0)">Analytics</a></li>
-                                    <li><a href="javascript:void(0)">Commerce</a></li>
-                                    <li><a href="javascript:void(0)">Insights</a></li>
-                                </ul>
+                                <!-- Single Widget -->
+                                <div class="footer-widget f-link">
+                                    <h5>Solutions</h5>
+                                    <ul>
+                                        <li><a href="javascript:void(0)">Komunitas</a></li>
+                                        <li><a href="javascript:void(0)">Motivasi & Healing</a></li>
+                                        <li><a href="javascript:void(0)">Program & Acara</a></li>
+                                        <li><a href="javascript:void(0)">Kegiatan Sosial</a></li>
+                                    </ul>
+                                </div>
+                                <!-- End Single Widget -->
                             </div>
-                            <!-- End Single Widget -->
-                        </div>
-                        <div class="col-lg-2 col-md-6 col-12">
-                            <!-- Single Widget -->
-                            <div class="footer-widget f-link">
-                                <h5>Support</h5>
-                                <ul>
-                                    <li><a href="javascript:void(0)">Pricing</a></li>
-                                    <li><a href="javascript:void(0)">Documentation</a></li>
-                                    <li><a href="javascript:void(0)">Guides</a></li>
-                                    <li><a href="javascript:void(0)">API Status</a></li>
-                                </ul>
+                            <div class="col-lg-2 col-md-6 col-12">
+                                <!-- Single Widget -->
+                                <div class="footer-widget f-link">
+                                    <h5>Support</h5>
+                                    <ul>
+                                        <li><a href="javascript:void(0)">Tentang Kami</a></li>
+                                        <li><a href="javascript:void(0)">Kontak & Lokasi</a></li>
+                                        <li><a href="javascript:void(0)">Privasi & Kebijakan</a></li>
+                                        <li><a href="javascript:void(0)">Syarat & Ketentuan</a></li>
+                                    </ul>
+                                </div>
+                                <!-- End Single Widget -->
                             </div>
-                            <!-- End Single Widget -->
-                        </div>
                         <div class="col-lg-4 col-md-6 col-12">
                             <!-- Single Widget -->
                             <div class="footer-widget newsletter">
@@ -592,11 +596,11 @@
     </footer>
     <!--/ End Footer Area -->
 
-    <div class="made-in-ayroui mt-4">
+    <!-- <div class="made-in-ayroui mt-4">
         <a href="https://ayroui.com" target="_blank" rel="nofollow">
             <img style="width:220px" src="assets/images/ayroui.svg">
         </a>
-    </div>
+    </div> -->
 
     <a href="#" class="scroll-top btn-hover">
         <i class="lni lni-chevron-up"></i>
