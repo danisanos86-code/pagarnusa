@@ -17,6 +17,7 @@ class anggotaModel extends Model
         'no_hp',
         'nik',
         'pekerjaan',
-        'status'
+        'status',
+        'id_anggota'
     ];
 }

@@ -12,7 +12,7 @@ class anggotaController extends Controller
 {
     public function index()
     {
-        $anggota = anggotaModel::all();
+        $anggota = anggotaModel::orderBy('id_anggota', 'desc')->get();
 
         return view('admin.anggota', compact('anggota'));
     }
@@ -24,6 +24,10 @@ class anggotaController extends Controller
 
     public function store(Request $request)
     {
+        date_default_timezone_set('Asia/Jakarta');
+
+        $anggota = anggotaModel::count();
+
         anggotaModel::create([
             'nama' => $request->nama,
             'tanggal_lahir' => $request->tanggal_lahir,
@@ -32,6 +36,7 @@ class anggotaController extends Controller
             'nik' => $request->nik,
             'pekerjaan' => $request->pekerjaan,
             'status' => true,
+            'id_anggota' => $anggota + 1 . ', ' . date('d') . ', ' . date('Y')
         ]);
 
         return redirect()->route('anggota.index');

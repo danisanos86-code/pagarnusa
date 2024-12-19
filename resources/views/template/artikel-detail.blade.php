@@ -44,10 +44,9 @@
             <div class="row">
                 <div class="col-lg-12">
                     <nav class="navbar navbar-expand-lg">
-                    <a class="navbar-brand" href="index.html" style="color: white; font-size: 2rem; text-decoration: none;">
-    KOTAHATI
-</a>
-
+                        <a class="navbar-brand" href="index.html">
+                            <img src="{{url('assets/images/white-logo.svg')}}" alt="Logo" />
+                        </a>
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNine"
                             aria-controls="navbarNine" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="toggler-icon"></span>
@@ -120,18 +119,17 @@
                                 <!-- Single Widget -->
                                 <div class="footer-widget f-about">
                                     <div class="logo">
-                                    <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
-    KOTAHATI
-</a>
-
+                                        <a href="index.html">
+                                            <img src="{{url('assets/images/logo.svg')}}" alt="#" class="img-fluid" />
+                                        </a>
                                     </div>
                                     <p>
                                         Making the world a better place through constructing elegant
                                         hierarchies.
                                     </p>
                                     <p class="copyright-text">
-                                        <span>© 2024 KOTAHATI.</span>Designed and Developed by
-                                        <a href="javascript:void(0)" rel="nofollow"> CV Jayla Tech </a>
+                                        <span>© 2024 Ayro UI.</span>Designed and Developed by
+                                        <a href="javascript:void(0)" rel="nofollow"> Ayro UI </a>
                                     </p>
                                 </div>
                                 <!-- End Single Widget -->
@@ -141,10 +139,10 @@
                                 <div class="footer-widget f-link">
                                     <h5>Solutions</h5>
                                     <ul>
-                                        <li><a href="javascript:void(0)">Komunitas</a></li>
-                                        <li><a href="javascript:void(0)">Motivasi & Healing</a></li>
-                                        <li><a href="javascript:void(0)">Program & Acara</a></li>
-                                        <li><a href="javascript:void(0)">Kegiatan Sosial</a></li>
+                                        <li><a href="javascript:void(0)">Marketing</a></li>
+                                        <li><a href="javascript:void(0)">Analytics</a></li>
+                                        <li><a href="javascript:void(0)">Commerce</a></li>
+                                        <li><a href="javascript:void(0)">Insights</a></li>
                                     </ul>
                                 </div>
                                 <!-- End Single Widget -->
@@ -154,10 +152,10 @@
                                 <div class="footer-widget f-link">
                                     <h5>Support</h5>
                                     <ul>
-                                        <li><a href="javascript:void(0)">Tentang Kami</a></li>
-                                        <li><a href="javascript:void(0)">Kontak & Lokasi</a></li>
-                                        <li><a href="javascript:void(0)">Privasi & Kebijakan</a></li>
-                                        <li><a href="javascript:void(0)">Syarat & Ketentuan</a></li>
+                                        <li><a href="javascript:void(0)">Pricing</a></li>
+                                        <li><a href="javascript:void(0)">Documentation</a></li>
+                                        <li><a href="javascript:void(0)">Guides</a></li>
+                                        <li><a href="javascript:void(0)">API Status</a></li>
                                     </ul>
                                 </div>
                                 <!-- End Single Widget -->
@@ -186,11 +184,11 @@
         </footer>
         <!--/ End Footer Area -->
 
-        <!-- <div class="made-in-ayroui mt-4">
+        <div class="made-in-ayroui mt-4">
             <a href="https://ayroui.com" target="_blank" rel="nofollow">
                 <img style="width:220px" src="{{url('assets/images/ayroui.svg')}}">
             </a>
-        </div> -->
+        </div>
 
         <a href="#" class="scroll-top btn-hover">
             <i class="lni lni-chevron-up"></i>

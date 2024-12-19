@@ -83,6 +83,7 @@
                 <table class="table table-striped" id="table1">
                     <thead>
                         <tr>
+                            <th>Id Anggota</th>
                             <th>Nama</th>
                             <th>Tanggal Lahir</th>
                             <th>No HP</th>
@@ -95,6 +96,7 @@
                     <tbody>
                         @foreach($anggota as $item)
                         <tr>
+                            <td>{{$item->id_anggota}}</td>
                             <td>{{$item->nama}}</td>
                             <td>{{$item->tanggal_lahir}}</td>
                             <td>{{$item->no_hp}}</td>
