@@ -12,7 +12,7 @@ class anggotaController extends Controller
 {
     public function index()
     {
-        $anggota = anggotaModel::orderBy('id_anggota', 'desc')->get();
+        $anggota = anggotaModel::orderBy('id_anggota', 'asc')->get();
 
         return view('admin.anggota', compact('anggota'));
     }
@@ -23,24 +23,34 @@ class anggotaController extends Controller
     }
 
     public function store(Request $request)
-    {
-        date_default_timezone_set('Asia/Jakarta');
+{
+    date_default_timezone_set('Asia/Jakarta');
+    $anggotaCount = anggotaModel::count() + 1;
+    $nomorUrut = str_pad($anggotaCount, 2, '0', STR_PAD_LEFT);
 
-        $anggota = anggotaModel::count();
+    
+    $tanggal = date('d');
+    $bulan = date('m');
+    $tahun = date('Y');
 
-        anggotaModel::create([
-            'nama' => $request->nama,
-            'tanggal_lahir' => $request->tanggal_lahir,
-            'alamat' => $request->alamat,
-            'no_hp' => $request->no_hp,
-            'nik' => $request->nik,
-            'pekerjaan' => $request->pekerjaan,
-            'status' => true,
-            'id_anggota' => $anggota + 1 . ', ' . date('d') . ', ' . date('Y')
-        ]);
+    
+    $idAnggota = $nomorUrut . $tanggal . $bulan . $tahun;
 
-        return redirect()->route('anggota.index');
-    }
+    
+    anggotaModel::create([
+        'nama' => $request->nama,
+        'tanggal_lahir' => $request->tanggal_lahir,
+        'alamat' => $request->alamat,
+        'no_hp' => $request->no_hp,
+        'nik' => $request->nik,
+        'pekerjaan' => $request->pekerjaan,
+        'status' => true,
+        'id_anggota' => $idAnggota,
+    ]);
+
+    return redirect()->route('anggota.index');
+}
+
 
     public function show(anggotaModel $anggota)
     {
