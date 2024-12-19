@@ -74,29 +74,31 @@
         type: 'bar',
         data: {
             labels: ['Presentase Anggota'],
-            datasets: [{
-                    label: 'Total Anggota Non-aktif',
-                    data: [<?= $presentase_aktif ?>],
-                    borderWidth: 1,
-                    backgroundColor: [
-                        'rgba(220,53,69,0.6)'
-                    ],
-                    borderColor: [
-                        'rgba(220,53,69,1)'
-                    ],
-                },
-                {
-                    label: 'Total Anggota Aktif',
-                    data: [<?= $presentase_nonaktif ?>],
-                    borderWidth: 1,
-                    backgroundColor: [
-                        'rgba(40,167,69,0.6)'
-                    ],
-                    borderColor: [
-                        'rgba(40,167,69, 1)',
-                    ],
-                }
-            ]
+            datasets: [
+                    {
+            label: 'Total Anggota Non-aktif',
+            data: [<?= $presentase_nonaktif ?>], // Ganti ke non-aktif
+            borderWidth: 1,
+            backgroundColor: [
+                'rgba(220,53,69,0.6)'
+            ],
+            borderColor: [
+                'rgba(220,53,69,1)'
+            ],
+            },
+        {
+            label: 'Total Anggota Aktif',
+            data: [<?= $presentase_aktif ?>], // Ganti ke aktif
+            borderWidth: 1,
+            backgroundColor: [
+                'rgba(40,167,69,0.6)'
+            ],
+            borderColor: [
+                'rgba(40,167,69, 1)',
+             ],
+        }
+    ]
+
         },
         options: {
             responsive: true,
