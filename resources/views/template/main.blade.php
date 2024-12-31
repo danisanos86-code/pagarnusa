@@ -339,27 +339,60 @@
     <!-- ===== service-area end ===== -->
 
 
-
-    <!-- Start Cta Area -->
-    <section id="call-action" class="call-action">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-xxl-6 col-xl-7 col-lg-8 col-md-9">
-                    <div class="inner-content">
-                        <h2>Temukan tempat di mana kebersamaan menjadi kekuatan.</h2>
-                        <p>
-                            Rasakan pemulihan yang membangun jiwa.<br />
-                            Temui inspirasi untuk terus melangkah. Bersama kami, wujudkan hidup yang lebih berarti. Jadilah bagian dari perjalanan ini.
-                        </p>
-                        <div class="light-rounded-buttons">
-                            <a href="javascript:void(0)" class="btn primary-btn-outline">Gabung Sekarang</a>
-                        </div>
+    <!-- Start Video Gallery Area -->
+<section id="video-gallery" class="video-gallery py-5">
+    <div class="container">
+        <div class="row justify-content-center text-center mb-4">
+            <div class="col-lg-8 col-md-10">
+                <h2 class="section-title text-gradient">Temukan Inspirasi Lewat Video</h2>
+                <p class="section-subtitle">
+                    Jelajahi konten video kami untuk menemukan cerita, tips, dan inspirasi untuk hidup yang lebih bermakna.
+                </p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <!-- Video 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="video-item shadow hover-scale">
+                    <div class="video-wrapper position-relative">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/YGJY47uXF-A" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
                     </div>
+                    
+                </div>
+            </div>
+            <!-- Video 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="video-item shadow hover-scale">
+                    <div class="video-wrapper position-relative">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/uoMGUhSqxOA" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                    </div>
+                   
+                </div>
+            </div>
+            <!-- Video 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="video-item shadow hover-scale">
+                    <div class="video-wrapper position-relative">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/K0KwTUZm3sM" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                              
+                    </div>
+                    
                 </div>
             </div>
         </div>
-    </section>
-    <!-- End Cta Area -->
+    </div>
+</section>
+<!-- End Video Gallery Area -->
+
 
 
 

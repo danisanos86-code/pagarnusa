@@ -1905,3 +1905,46 @@ p {
   color: var(--white);
   background-color: var(--primary-dark);
 }
+
+/* Section Title */
+.text-gradient {
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.section-subtitle {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* Video Item Styling */
+.video-item {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hover-scale iframe {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover iframe {
+  transform: scale(1.05);
+}
+
+.video-card {
+  position: relative;
+  width: 300px; /* Sesuaikan dengan ukuran video */
+  height: 200px; /* Sesuaikan dengan ukuran video */
+  overflow: hidden;
+}
+

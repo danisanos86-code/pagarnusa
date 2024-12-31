@@ -82,27 +82,37 @@
 
 
     <!-- ===== service-area start ===== -->
-    <section id="services" class="services-area services-eight">
-        <!--======  Start Section Title Five ======-->
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="content" id="visi_misi">
-                        <h2 class="fw-bold">{{$artikel->judul}}</h2>
-                        <p style="text-align: justify; font-size: 14px; color:#000" class="mt-4" id="visi">
-                            {!! $artikel->content !!}
-                        </p>
-                    </div>
-                </div>
-                <div class="col-12">
-                    <a href="{{url('/')}}" class="btn primary-btn-outline mt-5">Kembali</a>
+<section id="services" class="services-area services-eight" style="padding: 50px 0;">
+    <!--======  Start Section Title Five ======-->
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Menampilkan Gambar -->
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                <div class="card shadow-lg border-0" style="overflow: hidden; border-radius: 15px;">
+                    <img src="{{ asset($artikel->photo) }}" alt="Gambar Artikel" class="img-fluid" style="width: 100%; height: auto;">
                 </div>
             </div>
-            <!-- row -->
-            <!-- container -->
+            <!-- Menampilkan Konten -->
+            <div class="col-lg-6 col-md-12">
+                <div class="content">
+                    <!-- Menampilkan Judul -->
+                    <h2 class="fw-bold" style="margin-bottom: 30px;">{{$artikel->judul}}</h2>
+                    <!-- Menampilkan Konten Artikel -->
+                    <p style="text-align: justify; font-size: 16px; color:#000; line-height: 1.8;">
+                        {!! $artikel->content !!}
+                    </p>
+                    <!-- Tombol Kembali -->
+                    <div class="mt-4">
+                        <a href="{{ url('/') }}" class="btn primary-btn-outline">Kembali</a>
+                    </div>
+                </div>
+            </div>
         </div>
-        <!--======  End Section Title Five ======-->
-    </section>
+    </div>
+    <!--======  End Section Title Five ======-->
+</section>
+
+
 
     <!-- Start Latest News Area -->
     <div id="blog" class="latest-news-area section">
