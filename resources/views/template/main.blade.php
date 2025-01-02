@@ -272,7 +272,7 @@
                 <div class="col-lg-6 col-12">
                     <div class="about-five-content">
                         <h6 class="small-title text-lg">Tentang Kami</h6>
-                        <h2 class="main-title fw-bold">{{$tentang_kami->tentang_kami}}</h2>
+                        <h2 class="main-title fw-bold">{!!$tentang_kami->tentang_kami!!}</h2>
                         <div class="about-five-tab">
                             <nav>
                                 <div class="nav nav-tabs" id="nav-tab" role="tablist">
