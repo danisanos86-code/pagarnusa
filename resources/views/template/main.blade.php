@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
     <!--====== Title ======-->
-    <title>Kota Hati |  PT Kota Hati Nusantara</title>
+    <title>Kota Hati | PT Kota Hati Nusantara</title>
 
     <!--====== Favicon Icon ======-->
     <link rel="shortcut icon" href="../assets/images/favicon.svg" type="image/svg" />
@@ -44,9 +44,9 @@
             <div class="row">
                 <div class="col-lg-12">
                     <nav class="navbar navbar-expand-lg">
-                    <a class="navbar-brand" href="index.html" style="color: white; font-size: 2rem; text-decoration: none;">
-    KOTAHATI
-</a>
+                        <a class="navbar-brand" href="index.html" style="color: white; font-size: 2rem; text-decoration: none;">
+                            KOTAHATI
+                        </a>
 
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNine"
                             aria-controls="navbarNine" aria-expanded="false" aria-label="Toggle navigation">
@@ -101,9 +101,9 @@
         </div>
         <div class="sidebar-content">
             <div class="sidebar-logo">
-            <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
-                KOTAHATI
-            </a>
+                <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
+                    KOTAHATI
+                </a>
 
             </div>
             <p class="text">Komunitas yang diciptakan untuk menginspirasi, berbagi, dan membangun masa depan yang lebih baik bersama PT Kota Hati Nusantara. </p>
@@ -168,7 +168,7 @@
                 </div>
                 <div class="col-lg-6 col-md-12 col-12">
                     <div class="header-image">
-                        <img src="assets/images/header/hero-image1.jpg" alt="#" />
+                        <img src="{{$data->foto}}" alt="#" />
                     </div>
                 </div>
             </div>
@@ -266,13 +266,13 @@
                             <circle cx="60.333" cy="132" r="1.66667" fill="#DADADA" />
                             <circle cx="104" cy="132" r="1.66667" fill="#DADADA" />
                         </svg>
-                        <img src="assets/images/about/about-img2.jpg" alt="about" />
+                        <img src="{{$tentang_kami->foto}}" alt="about" />
                     </div>
                 </div>
                 <div class="col-lg-6 col-12">
                     <div class="about-five-content">
                         <h6 class="small-title text-lg">Tentang Kami</h6>
-                        <h2 class="main-title fw-bold">KOTAHATI adalah wadah persaudaraan tanpa membedakan, mewujudkan hiduo bahagia, sehat dan sukses melalui 3 program : </h2>
+                        <h2 class="main-title fw-bold">{{$tentang_kami->tentang_kami}}</h2>
                         <div class="about-five-tab">
                             <nav>
                                 <div class="nav nav-tabs" id="nav-tab" role="tablist">
@@ -286,18 +286,13 @@
                             </nav>
                             <div class="tab-content" id="nav-tabContent">
                                 <div class="tab-pane fade show active" id="nav-who" role="tabpanel" aria-labelledby="nav-who-tab">
-                                    <p>Memotivasi semua anggota komunitas, untuk mendapatkan informasi bisnis, pendampingan bisnis, informasi pekerjaan, usaha, jeli melihat peluang, dan mampu mengeksekusi peluang menjadi bisnis yang menguntungkan, sehingga bisa meningkatkan kesejahteraan anggota.</p>
-                                    <p>Bentuk kegiatannya seperti pertemuan rutin dan penguatan semangat hidup/motivasi, konsultasi keuangan gratis, mengasah kepekaan mengenali peluang usaha, membangkitkan semangat dan keberanian bergerak, menghadapi resiko, dan kerja keras. Membangun komitmen, tenggung jawab, konsisten, ulet, tahan banting terhadap kesulitan, membangun mental bertarung/bersaing dalam produktifitas, untuk mencapai SUKSES bersama.</p>
+                                    {!! $tentang_kami->motivating !!}
                                 </div>
                                 <div class="tab-pane fade" id="nav-vision" role="tabpanel" aria-labelledby="nav-vision-tab">
-                                    <p>Menyehatkan anggota KOTAHATI baik sehat raga, mental dan spiritual melalui kosultasi fisologis, psikologis, dan supranatural. Pendekatan yang dilakukan baik medis maupun non medis melalui penyembuhan medis dan praktisi spiritual/agama dari semua keyakinan, seperti rukiyah, yoga, meditasi, kebaktian kebangkitan rohani (KKR), dan lain-lain. 
-                                        Agar anggota tetap sehat, KOTAHATI akan mengajak anggotanya untuk menciptakan kejernihan pikiran dan hati agar tetap jernih, sehingga dapat menyembuhkan segala penyakit.
-                                    </p>
-                                    <p>Bentuk kegiatannya seperti pengobatan gratis, terapi, konsultasi Kesehatan, psikologi gratis, menghadirkan  tenaga medis, kyai/ulama, praktisi spiritual dari seluruh keyakinan untuk memberikan keyakinan diri serta optimisme untuk hidup lebih SEHAT.</p>
+                                    {!! $tentang_kami->healing !!}
                                 </div>
                                 <div class="tab-pane fade" id="nav-history" role="tabpanel" aria-labelledby="nav-history-tab">
-                                    <p>Anggota diajak menikmati kehidupan dengan kegiatan penyegaran fisik dan pikiran melalui kegiatan bersama seperti olahraga bersama dan rekreasi. Menyegarkan kembali pikiran dan badan yang lelah akibat kerasnya dinamika kehidupan. Untuk menyegarkan kembali pikiran oleh padatnya aktifitas kehidupan dilakukan dengan berbagai kegiatan bersama yang menyenangkan dan menyehatkan.</p>
-                                    <p>RBentuk kegiatannya bisa berupa senam, lari, bersepeda, lomba-lomba olah raga ringan, tamasya, tour, membentuk komunitas sosialita, komunitas manula, Man Balian Lovers, kegiatan social seperti malam amal dan hiburan, donor darah dan kegiatan menyenangkan lainnya, sehingga tercipta rasa BAHAGIA dalam menjalani hidup.</p>
+                                    {!! $tentang_kami->refreshing !!}
                                 </div>
                             </div>
                         </div>
@@ -340,58 +335,35 @@
 
 
     <!-- Start Video Gallery Area -->
-<section id="video-gallery" class="video-gallery py-5">
-    <div class="container">
-        <div class="row justify-content-center text-center mb-4">
-            <div class="col-lg-8 col-md-10">
-                <h2 class="section-title text-gradient">Temukan Inspirasi Lewat Video</h2>
-                <p class="section-subtitle">
-                    Jelajahi konten video kami untuk menemukan cerita, tips, dan inspirasi untuk hidup yang lebih bermakna.
-                </p>
+    <section id="video-gallery" class="video-gallery py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-4">
+                <div class="col-lg-8 col-md-10">
+                    <h2 class="section-title text-gradient">Temukan Inspirasi Lewat Video</h2>
+                    <p class="section-subtitle">
+                        Jelajahi konten video kami untuk menemukan cerita, tips, dan inspirasi untuk hidup yang lebih bermakna.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Video 1 -->
+                @foreach($video as $vd)
+                <div class="col-lg-4 col-md-6">
+                    <div class="video-item shadow hover-scale">
+                        <div class="video-wrapper position-relative">
+                            <iframe width="100%" height="200" src="{{$vd->link}}"
+                                title="{{$vd->judul}}" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                        </div>
+
+                    </div>
+                </div>
+                @endforeach
             </div>
         </div>
-        <div class="row g-4">
-            <!-- Video 1 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="video-item shadow hover-scale">
-                    <div class="video-wrapper position-relative">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/YGJY47uXF-A" 
-                                title="YouTube video player" frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowfullscreen></iframe>
-                    </div>
-                    
-                </div>
-            </div>
-            <!-- Video 2 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="video-item shadow hover-scale">
-                    <div class="video-wrapper position-relative">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/uoMGUhSqxOA" 
-                                title="YouTube video player" frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowfullscreen></iframe>
-                    </div>
-                   
-                </div>
-            </div>
-            <!-- Video 3 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="video-item shadow hover-scale">
-                    <div class="video-wrapper position-relative">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/K0KwTUZm3sM" 
-                                title="YouTube video player" frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowfullscreen></iframe>
-                              
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- End Video Gallery Area -->
+    </section>
+    <!-- End Video Gallery Area -->
 
 
 
@@ -456,8 +428,7 @@
                                     </div>
                                     <div class="contact-content">
                                         <h4>Contact</h4>
-                                        <p>0984537278623</p>
-                                        <p>yourmail@gmail.com</p>
+                                        {!! $kontak_kami->contact !!}
                                     </div>
                                 </div>
                             </div>
@@ -468,8 +439,7 @@
                                     </div>
                                     <div class="contact-content">
                                         <h4>Address</h4>
-                                        <p>175 5th Ave, New York, NY 10010</p>
-                                        <p>United States</p>
+                                        {!! $kontak_kami->address !!}
                                     </div>
                                 </div>
                             </div>
@@ -480,8 +450,7 @@
                                     </div>
                                     <div class="contact-content">
                                         <h4>Schedule</h4>
-                                        <p>24 Hours / 7 Days Open</p>
-                                        <p>Office time: 10 AM - 5:30 PM</p>
+                                        {!! $kontak_kami->schedule !!}
                                     </div>
                                 </div>
                             </div>
@@ -498,7 +467,7 @@
                                         Ready to Get Started
                                     </h2> -->
                                     <p>
-                                    Jangan ragu untuk menghubungi kami dan berdiskusi lebih lanjut. 
+                                        Jangan ragu untuk menghubungi kami dan berdiskusi lebih lanjut.
                                     </p>
                                 </div>
                             </div>
@@ -563,9 +532,9 @@
                             <!-- Single Widget -->
                             <div class="footer-widget f-about">
                                 <div class="logo">
-                                <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
-                                    KOTAHATI
-                                </a>
+                                    <a class="navbar-brand" href="index.html" style="color: black; font-size: 2rem; text-decoration: none;">
+                                        KOTAHATI
+                                    </a>
 
                                 </div>
                                 <p>
@@ -573,38 +542,38 @@
                                     hierarchies.
                                 </p>
                                 <p class="copyright-text">
-                                        <span>© 2024 KOTAHATI.</span>Designed and Developed by
-                                        <a href="javascript:void(0)" rel="nofollow"> CV Jayla Tech </a>
-                                    </p>
+                                    <span>© 2024 KOTAHATI.</span>Designed and Developed by
+                                    <a href="javascript:void(0)" rel="nofollow"> CV Jayla Tech </a>
+                                </p>
                             </div>
                             <!-- End Single Widget -->
                         </div>
                         <div class="col-lg-2 col-md-6 col-12">
-                                <!-- Single Widget -->
-                                <div class="footer-widget f-link">
-                                    <h5>Solutions</h5>
-                                    <ul>
-                                        <li><a href="javascript:void(0)">Komunitas</a></li>
-                                        <li><a href="javascript:void(0)">Motivasi & Healing</a></li>
-                                        <li><a href="javascript:void(0)">Program & Acara</a></li>
-                                        <li><a href="javascript:void(0)">Kegiatan Sosial</a></li>
-                                    </ul>
-                                </div>
-                                <!-- End Single Widget -->
+                            <!-- Single Widget -->
+                            <div class="footer-widget f-link">
+                                <h5>Solutions</h5>
+                                <ul>
+                                    <li><a href="javascript:void(0)">Komunitas</a></li>
+                                    <li><a href="javascript:void(0)">Motivasi & Healing</a></li>
+                                    <li><a href="javascript:void(0)">Program & Acara</a></li>
+                                    <li><a href="javascript:void(0)">Kegiatan Sosial</a></li>
+                                </ul>
                             </div>
-                            <div class="col-lg-2 col-md-6 col-12">
-                                <!-- Single Widget -->
-                                <div class="footer-widget f-link">
-                                    <h5>Support</h5>
-                                    <ul>
-                                        <li><a href="javascript:void(0)">Tentang Kami</a></li>
-                                        <li><a href="javascript:void(0)">Kontak & Lokasi</a></li>
-                                        <li><a href="javascript:void(0)">Privasi & Kebijakan</a></li>
-                                        <li><a href="javascript:void(0)">Syarat & Ketentuan</a></li>
-                                    </ul>
-                                </div>
-                                <!-- End Single Widget -->
+                            <!-- End Single Widget -->
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <!-- Single Widget -->
+                            <div class="footer-widget f-link">
+                                <h5>Support</h5>
+                                <ul>
+                                    <li><a href="javascript:void(0)">Tentang Kami</a></li>
+                                    <li><a href="javascript:void(0)">Kontak & Lokasi</a></li>
+                                    <li><a href="javascript:void(0)">Privasi & Kebijakan</a></li>
+                                    <li><a href="javascript:void(0)">Syarat & Ketentuan</a></li>
+                                </ul>
                             </div>
+                            <!-- End Single Widget -->
+                        </div>
                         <div class="col-lg-4 col-md-6 col-12">
                             <!-- Single Widget -->
                             <div class="footer-widget newsletter">

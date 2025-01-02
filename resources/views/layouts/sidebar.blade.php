@@ -30,6 +30,12 @@
                         <span>Artikel</span>
                     </a>
                 </li>
+                <li class="sidebar-item {{ Request::is('*video') ? 'active' : '' }}">
+                    <a href="{{route('video.index')}}" class='sidebar-link'>
+                        <i class="bi bi-camera-reels-fill"></i>
+                        <span>Video</span>
+                    </a>
+                </li>
                 <li class="sidebar-item {{ Request::is('*setting_*') ? 'active' : '' }}">
                     <a href="{{route('header')}}" class='sidebar-link'>
                         <i class="bi bi-gear"></i>

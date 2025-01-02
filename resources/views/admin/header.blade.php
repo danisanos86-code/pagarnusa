@@ -28,6 +28,14 @@
                             <a class="nav-link" href="{{route('embed_link')}}"
                                 role="tab">Embed Link</a>
                         </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('setting_kontak_kami.index')}}"
+                                role="tab">Kontak Kami</a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('setting_tentang_kami.index')}}"
+                                role="tab">Tentang Kami</a>
+                        </li>
                     </ul>
                     <div class="tab-content pb-4" id="myTabContent">
                         <form class="form form-vertical" method="post" action="{{route('header_proccess')}}" enctype="multipart/form-data">
@@ -49,6 +57,18 @@
                                             </textarea>
                                         </div>
                                     </div>
+                                    @if($data != null)
+                                    <div class="col-12 mb-2 mt-3">
+                                        <img src="{{url($data->foto)}}" alt="" width="150">
+                                    </div>
+                                    @endif
+                                    <div class="col-12">
+                                        <label for="">Foto</label>
+                                        <div class="form-group mt-2">
+                                            <input type="file" class="form-control" name="foto" placeholder="Foto" value="">
+                                        </div>
+                                    </div>
+
                                     <div class="col-12 d-flex justify-content-end">
                                         <button type="submit" class="btn btn-primary me-1 mb-1">Submit</button>
                                         <button type="reset" class="btn btn-light-secondary me-1 mb-1">Reset</button>

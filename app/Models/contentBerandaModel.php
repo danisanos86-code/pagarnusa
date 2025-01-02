@@ -12,6 +12,7 @@ class contentBerandaModel extends Model
 
     protected $fillable = [
         'header',
-        'content'
+        'content',
+        'foto'
     ];
 }

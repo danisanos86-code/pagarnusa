@@ -28,6 +28,14 @@
                             <a class="nav-link" href="{{route('embed_link')}}"
                                 role="tab">Embed Link</a>
                         </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('setting_kontak_kami.index')}}"
+                                role="tab">Kontak Kami</a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link" href="{{route('setting_tentang_kami.index')}}"
+                                role="tab">Tentang Kami</a>
+                        </li>
                     </ul>
                     <div class="tab-content pb-4" id="myTabContent">
                         <form class="form form-vertical" method="post" action="{{route('visi_misi_proccess')}}" enctype="multipart/form-data">

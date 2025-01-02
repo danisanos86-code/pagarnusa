@@ -6,6 +6,7 @@ use App\Models\contentBerandaModel;
 use App\Models\embedLinkModel;
 use App\Models\visiMisiModel;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\File;
 
 class settingController extends Controller
 {
@@ -59,15 +60,33 @@ class settingController extends Controller
     public function header_proccess(Request $request)
     {
         if ($request->id == null || $request->id == '') {
-            contentBerandaModel::create([
-                'header' => $request->judul,
-                'content'  => $request->content
-            ]);
+            if ($request->hasFile('foto')) {
+                $image = $request->file('foto');
+                $new_image = rand() . '.' . $image->getClientOriginalExtension();
+                $image->move(public_path('assets/images/beranda'), $new_image);
+
+                contentBerandaModel::create([
+                    'header' => $request->judul,
+                    'foto' => 'assets/images/beranda/' . $new_image,
+                    'content'  => $request->content
+                ]);
+            }
+
             return redirect()->route('header')->with(['success' => 'Konten Header Berhasil Ditambahkan']);
         } else {
             $data = contentBerandaModel::find($request->id);
             $data->header = $request->judul;
             $data->content = $request->content;
+            if ($request->hasfile('foto')) {
+                $image = $request->file('foto');
+                $destination = $data->foto;
+                if (File::exists($destination)) {
+                    File::delete($destination);
+                }
+                $file_image = rand() . '.' . $image->getClientOriginalExtension();
+                $image->move(public_path('assets/images/beranda/'), $file_image);
+                $data->foto = 'assets/images/beranda/' . $file_image;
+            }
             $data->update();
             return redirect()->route('header')->with(['success' => 'Konten Header Berhasil Diperbarui']);
         }
