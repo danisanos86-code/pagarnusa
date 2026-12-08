@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Models\artikelModel;
+use App\Models\embedLinkModel;
+use App\Models\kontakKamiModel;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 
@@ -41,8 +43,14 @@ class artikelController extends Controller
     public function show($id)
     {
         $artikel = artikelModel::find($id);
+        if (!$artikel) {
+            abort(404);
+        }
+        $link_wa = embedLinkModel::where('jenis', 'wa')->first();
+        $kontak_kami = kontakKamiModel::first();
+        $related_news = artikelModel::where('id', '!=', $id)->orderBy('created_at', 'desc')->limit(3)->get();
 
-        return view('template.artikel-detail', compact('artikel'));
+        return view('template.artikel-detail', compact('artikel', 'link_wa', 'kontak_kami', 'related_news'));
     }
 
     public function edit(artikelModel $artikel)
@@ -80,11 +88,13 @@ class artikelController extends Controller
     public function destroy($id)
     {
         $data = artikelModel::find($id);
-        $location = $data->picture;
-        if (File::exists($location)) {
-            File::delete($location);
+        if ($data) {
+            $location = public_path($data->photo);
+            if ($data->photo && File::exists($location)) {
+                File::delete($location);
+            }
+            $data->delete();
         }
-        $data->delete();
 
         return redirect()->route('artikel.index');
     }

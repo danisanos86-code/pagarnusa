@@ -40,8 +40,7 @@ class LoginController extends Controller
 
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
-            // dd('menegangkan');
-            redirect()->route('dashboard');
+            return redirect()->route('dashboard');
         }
 
         // Jika login gagal

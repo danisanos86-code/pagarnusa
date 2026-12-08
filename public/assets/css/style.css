@@ -4,24 +4,24 @@
 ===========================*/
 :root {
   --font-family: "Inter", sans-serif;
-  --primary: #155bd5;
-  --primary-dark: #1c3ab6;
-  --primary-light: #e2f1ff;
-  --accent: #00d4d7;
-  --accent-dark: #00bac1;
-  --accent-light: #dff9f8;
-  --success: #13d527;
-  --success-dark: #00ae11;
-  --success-light: #eafbe7;
-  --secondary: #8f15d5;
-  --secondary-dark: #6013c7;
-  --secondary-light: #f4e5fa;
+  --primary: #0f6b32;
+  --primary-dark: #094921;
+  --primary-light: #e6f4ea;
+  --accent: #1ea34d;
+  --accent-dark: #15803d;
+  --accent-light: #dcfce7;
+  --success: #16a34a;
+  --success-dark: #15803d;
+  --success-light: #dcfce7;
+  --secondary: #1b8a44;
+  --secondary-dark: #0f6b32;
+  --secondary-light: #e6f4ea;
   --info: #15b2d5;
   --info-dark: #0f8ca8;
   --info-light: #e0f5fa;
-  --caution: #dbbb25;
-  --caution-dark: #d58f15;
-  --caution-light: #fbf9e4;
+  --caution: #d4a017;
+  --caution-dark: #b4820c;
+  --caution-light: #fef9e7;
   --error: #e6185e;
   --error-dark: #bf1257;
   --error-light: #fce4eb;
@@ -37,15 +37,15 @@
   --light-2: #f5f5f5;
   --light-3: #fafafa;
   --white: #ffffff;
-  --gradient-1: linear-gradient(180deg, #155bd5 0%, #1c3ab6 100%);
-  --gradient-2: linear-gradient(180deg, #155bd5 13.02%, #00d4d7 85.42%);
-  --gradient-3: linear-gradient(180deg, #155bd5 0%, #8f15d5 100%);
-  --gradient-4: linear-gradient(180deg, #155bd5 0%, #13d527 100%);
-  --gradient-5: linear-gradient(180deg, #155bd5 0%, #15bbd5 100%);
-  --gradient-6: linear-gradient(180deg, #155bd5 0%, #dbbb25 100%);
-  --gradient-7: linear-gradient(180deg, #155bd5 0%, #e6185e 100%);
-  --gradient-8: linear-gradient(180deg, #1c3ab6 0%, #00bac1 100%);
-  --gradient-9: linear-gradient(180deg, #00d4d7 13.02%, #155bd5 85.42%);
+  --gradient-1: linear-gradient(180deg, #0f6b32 0%, #094921 100%);
+  --gradient-2: linear-gradient(180deg, #0f6b32 13.02%, #1ea34d 85.42%);
+  --gradient-3: linear-gradient(180deg, #0f6b32 0%, #15803d 100%);
+  --gradient-4: linear-gradient(180deg, #0f6b32 0%, #22c55e 100%);
+  --gradient-5: linear-gradient(180deg, #0f6b32 0%, #1ea34d 100%);
+  --gradient-6: linear-gradient(180deg, #0f6b32 0%, #d4a017 100%);
+  --gradient-7: linear-gradient(180deg, #0f6b32 0%, #094921 100%);
+  --gradient-8: linear-gradient(180deg, #094921 0%, #1ea34d 100%);
+  --gradient-9: linear-gradient(180deg, #1ea34d 13.02%, #0f6b32 85.42%);
   --shadow-1: 0px 0px 1px rgba(40, 41, 61, 0.08),
     0px 0.5px 2px rgba(96, 97, 112, 0.16);
   --shadow-2: 0px 0px 1px rgba(40, 41, 61, 0.04),
@@ -1908,7 +1908,7 @@ p {
 
 /* Section Title */
 .text-gradient {
-  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  background: linear-gradient(90deg, #094921, #1ea34d);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -1947,4 +1947,241 @@ p {
   height: 200px; /* Sesuaikan dengan ukuran video */
   overflow: hidden;
 }
+
+/* ===== Pagar Nusa Custom Enhancements ===== */
+.navbar-area.navbar-nine {
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+}
+.navbar-brand-pn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff !important;
+  text-decoration: none;
+}
+.navbar-brand-pn .brand-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.navbar-brand-pn img.logo-pn {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+.navbar-brand-pn .brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.navbar-brand-pn .brand-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+}
+.navbar-brand-pn .brand-subtitle {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+.navbar-brand-pn.brand-dark .brand-title {
+  color: var(--primary-dark);
+}
+.navbar-brand-pn.brand-dark .brand-subtitle {
+  color: var(--dark-3);
+}
+.navbar-brand-pn.brand-dark img.logo-nu {
+  border-color: var(--primary);
+}
+
+/* Navbar Dropdown Pendaftaran */
+.navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu {
+  width: 285px;
+  padding: 8px;
+  border: 1px solid rgba(15, 107, 50, 0.12);
+}
+.navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu li a {
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 10px 14px;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu li:hover > a {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+  padding-left: 18px;
+}
+@media only screen and (max-width: 991px) {
+  .navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu {
+    background-color: rgba(9, 73, 33, 0.95);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    padding: 4px 12px;
+    height: auto !important;
+    display: none;
+  }
+  .navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu.show {
+    display: block;
+  }
+  .navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu li a {
+    color: rgba(255, 255, 255, 0.92) !important;
+    padding: 8px 10px;
+  }
+  .navbar-area.navbar-nine .navbar .navbar-nav .nav-item .sub-menu li:hover > a {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff !important;
+  }
+}
+
+/* Hero enhancements */
+.header-eight {
+  background: linear-gradient(135deg, #094921 0%, #0f6b32 55%, #16853f 100%);
+}
+.header-eight .header-image img {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  max-height: 430px;
+  object-fit: cover;
+}
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* About description */
+.about-five-content .about-description {
+  margin-top: 16px;
+  color: var(--dark-2);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.about-image-five img {
+  border-radius: 12px;
+  box-shadow: var(--shadow-4);
+  max-height: 460px;
+  object-fit: cover;
+}
+
+/* Visi Misi & Pendaftaran Cards */
+.visi-misi-card {
+  background: var(--white);
+  border: 1px solid #d9ebdf;
+  border-top: 4px solid var(--primary);
+  border-radius: 14px;
+  padding: 32px;
+  height: 100%;
+  box-shadow: var(--shadow-2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.visi-misi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-4);
+}
+.visi-misi-card .vm-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+.pendaftaran-section {
+  background: linear-gradient(180deg, #f3faf5 0%, #ffffff 100%);
+  padding: 90px 0;
+}
+.pendaftaran-card {
+  background: #ffffff;
+  border: 1px solid #d9ebdf;
+  border-radius: 16px;
+  padding: 34px;
+  height: 100%;
+  box-shadow: var(--shadow-2);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.pendaftaran-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-4);
+  border-color: var(--primary);
+}
+.pendaftaran-card .card-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+/* News cards */
+.latest-news-area .single-news {
+  background: #ffffff;
+  border: 1px solid #ebeff0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+  transition: all 0.3s ease;
+  height: calc(100% - 30px);
+  cursor: pointer;
+}
+.latest-news-area .single-news:hover {
+  box-shadow: var(--shadow-4);
+  transform: translateY(-4px);
+}
+.latest-news-area .single-news .image {
+  height: 220px;
+  border-radius: 0;
+}
+.latest-news-area .single-news .image img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+}
+.latest-news-area .single-news .content-body {
+  padding: 22px;
+}
+.latest-news-area .single-news .content-body .title {
+  margin: 0 0 12px 0;
+  font-size: 1.2rem;
+}
+
+/* Video section */
+.video-gallery {
+  background-color: var(--light-3);
+}
+.video-item {
+  border: 1px solid #e5ece8;
+}
+.video-item .video-caption {
+  padding: 14px 16px;
+  font-weight: 600;
+  color: var(--dark-1);
+  font-size: 0.95rem;
+}
+
+/* Map spacing fix */
+.map-style-9 {
+  margin-top: 60px;
+}
+
 

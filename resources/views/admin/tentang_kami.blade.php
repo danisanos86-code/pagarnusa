@@ -1,93 +1,66 @@
 @extends('layouts.app')
 
-@push('css')
-
-<link rel="stylesheet" href="{{ asset('assets/admin/extensions/simple-datatables/style.css') }}">
-<link rel="stylesheet" href="{{ asset('assets/admin/css/pages/simple-datatables.css') }}">
-@endpush
-
 @section('main')
-<div class="page-heading">
-    <h3>Tentang Kami</h3>
+<div class="page-heading d-flex justify-content-between align-items-center">
+    <h3>Pengaturan Sejarah Pagar Nusa</h3>
+    <a href="{{ route('dashboard') }}" class="btn btn-sm btn-outline-success">Kembali ke Dashboard</a>
 </div>
 <div class="page-content">
     <section class="row">
         <div class="col-md-12">
             <div class="card">
                 <div class="card-body">
-                    <ul class="nav nav-tabs" id="myTab" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link" href="{{route('header')}}"
-                                role="tab">Header</a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link" href="{{route('visi_misi')}}"
-                                role="tab">Visi & Misi</a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link" href="{{route('embed_link')}}"
-                                role="tab">Embed Link</a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link" href="{{route('setting_kontak_kami.index')}}"
-                                role="tab">Kontak Kami</a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{route('setting_tentang_kami.index')}}"
-                                role="tab">Tentang Kami</a>
-                        </li>
-                    </ul>
+                    @include('admin.partials.setting_tabs')
                     <div class="tab-content pb-4" id="myTabContent">
-                        <form class="form form-vertical" method="post" action="{{route('setting_tentang_kami.index')}}" enctype="multipart/form-data">
+                        <div class="alert alert-light border mt-4 mb-0">
+                            <small class="text-muted">
+                                Bagian Sejarah di beranda mengacu pada sejarah resmi <a href="https://pagarnusa.or.id/sejarah/" target="_blank" class="text-success fw-semibold">pagarnusa.or.id/sejarah</a>.
+                                Anda dapat menyimpan atau memperbarui catatan Sejarah di bawah ini.
+                            </small>
+                        </div>
+                        <form class="form form-vertical" method="post" action="{{ route('setting_tentang_kami.store') }}" enctype="multipart/form-data">
                             @csrf
                             <div class="form-body">
                                 <div class="row">
                                     <div class="col-12 mb-2 mt-4">
-                                        <label for="">Tentang Kami</label>
+                                        <label for="tentang_kami">Ringkasan Sejarah PSNU Pagar Nusa</label>
                                         <div class="form-group">
-                                            <input type="hidden" name="id" value="{{$data == null ? '' : $data->id}}">
-                                            <textarea class="summernote" name="tentang_kami" required>
-                                            {{$data == null ? '' : $data->tentang_kami}}
-                                            </textarea>
+                                            <input type="hidden" name="id" value="{{ $data == null ? '' : $data->id }}">
+                                            <textarea id="tentang_kami" class="summernote" name="tentang_kami" required>{{ $data == null ? 'Lahirnya Pencak Silat Nahdlatul Ulama (PSNU) Pagar Nusa berawal dari keprihatinan para ulama dan pendekar Nahdlatul Ulama terhadap surutnya tradisi pencak silat di lingkungan pondok pesantren, hingga dideklarasikan pada 3 Januari 1986 di Pondok Pesantren Lirboyo, Kediri.' : $data->tentang_kami }}</textarea>
                                         </div>
                                     </div>
                                     <div class="col-12">
-                                        <label for="">Motivating</label>
+                                        <label for="motivating">Tahap 1: Inisiasi & Musyawarah Tebuireng (1985)</label>
                                         <div class="form-group">
-                                            <textarea class="summernote" name="motivating" required>
-                                            {{$data == null ? '' : $data->motivating}}
-                                            </textarea>
+                                            <textarea id="motivating" class="summernote" name="motivating" required>{{ $data == null ? 'KH. Suharbillah sowan kepada KH. A. Mustofa Bisri (Gus Mus) yang mengarahkannya menemui KH. Abdullah Maksum Jauhari (Gus Maksum) di Lirboyo, lalu digelar musyawarah awal di Ponpes Tebuireng Jombang pada 27 September 1985.' : $data->motivating }}</textarea>
                                         </div>
                                     </div>
                                     <div class="col-12">
-                                        <label for="">Healing</label>
+                                        <label for="healing">Tahap 2: Deklarasi Lirboyo (3 Januari 1986)</label>
                                         <div class="form-group">
-                                            <textarea class="summernote" name="healing" required>
-                                            {{$data == null ? '' : $data->healing}}
-                                            </textarea>
+                                            <textarea id="healing" class="summernote" name="healing" required>{{ $data == null ? 'Pada 3 Januari 1986 M (22 Rabiul Akhir 1406 H) di Ponpes Lirboyo Kediri, secara resmi didirikan IPS-NU Pagar Nusa dengan KH. Abdullah Maksum Jauhari (Gus Maksum) sebagai Ketua Umum pertama.' : $data->healing }}</textarea>
                                         </div>
                                     </div>
                                     <div class="col-12">
-                                        <label for="">Refreshing</label>
+                                        <label for="refreshing">Tahap 3: Nama, Lambang & Badan Otonom NU</label>
                                         <div class="form-group">
-                                            <textarea class="summernote" name="refreshing" required>
-                                            {{$data == null ? '' : $data->refreshing}}
-                                            </textarea>
+                                            <textarea id="refreshing" class="summernote" name="refreshing" required>{{ $data == null ? 'Nama Pagar Nusa diusulkan oleh KH. Mujib Ridlwan dan KH. Anas Thohir, lambang segi lima oleh KH. Suharbillah, lalu disahkan menjadi Lembaga NU (1999) dan Banom NU pada Muktamar NU ke-31 di Boyolali (2004).' : $data->refreshing }}</textarea>
                                         </div>
                                     </div>
-                                    @if($data != null)
+                                    @if($data != null && $data->foto)
                                     <div class="col-12 mb-2 mt-3">
-                                        <img src="{{url($data->foto)}}" alt="" width="150">
+                                        <label class="d-block mb-1">Foto / Lambang Saat Ini</label>
+                                        <img src="{{ asset($data->foto) }}" alt="Sejarah Pagar Nusa" width="160" class="rounded border">
                                     </div>
                                     @endif
                                     <div class="col-12">
-                                        <label for="">Foto</label>
+                                        <label for="foto">Foto / Lambang (Opsional)</label>
                                         <div class="form-group mt-2">
-                                            <input type="file" class="form-control" name="foto" placeholder="Foto" value="">
+                                            <input type="file" id="foto" class="form-control" name="foto" accept="image/*">
                                         </div>
                                     </div>
-                                    <div class="col-12 d-flex justify-content-end">
-                                        <button type="submit" class="btn btn-primary me-1 mb-1">Submit</button>
+                                    <div class="col-12 d-flex justify-content-end mt-3">
+                                        <button type="submit" class="btn btn-primary me-1 mb-1">Simpan Pengaturan Sejarah</button>
                                         <button type="reset" class="btn btn-light-secondary me-1 mb-1">Reset</button>
                                     </div>
                                 </div>
@@ -100,8 +73,3 @@
     </section>
 </div>
 @endsection
-
-@push('js')
-<script src="{{ asset('assets/admin/extensions/simple-datatables/umd/simple-datatables.js') }}"></script>
-<script src="{{ asset('assets/admin/js/pages/simple-datatables.js') }}"></script>
-@endpush

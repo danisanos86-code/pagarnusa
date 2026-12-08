@@ -8,20 +8,20 @@
 
 @section('main')
 <div class="page-heading">
-    <h3>Data Artikel</h3>
+    <h3>Data News / Berita</h3>
 </div>
 <div class="page-content">
     <section class="row">
         <div class="card">
             <div class="card-header">
                 <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#tambahArtikel">
-                    Tambah Artikel
+                    Tambah News / Berita
                 </button>
                 <div class="modal fade text-left" id="tambahArtikel" tabindex="-1" role="dialog" aria-hidden="true">
                     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable" role="document">
                         <div class="modal-content">
                             <div class="modal-header bg-primary">
-                                <h5 class="modal-title white">Tambah Artikel Baru</h5>
+                                <h5 class="modal-title white">Tambah News Baru</h5>
                                 <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
                                     <i data-feather="x"></i>
                                 </button>
@@ -86,7 +86,7 @@
                                         <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable" role="document">
                                             <div class="modal-content">
                                                 <div class="modal-header bg-warning">
-                                                    <h5 class="modal-title white">Edit Artikel</h5>
+                                                    <h5 class="modal-title white">Edit News</h5>
                                                     <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
                                                         <i data-feather="x"></i>
                                                     </button>

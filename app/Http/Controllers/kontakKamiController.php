@@ -29,22 +29,24 @@ class kontakKamiController extends Controller
      */
     public function store(Request $request)
     {
-        if ($request->id == null || $request->id == '') {
+        $data = $request->id ? kontakKamiModel::find($request->id) : kontakKamiModel::first();
+
+        if (!$data) {
             kontakKamiModel::create([
-                'contact' => $request->contact,
-                'address' => $request->address,
-                'schedule' => $request->schedule,
+                'contact' => $request->contact ?? '',
+                'address' => $request->address ?? '',
+                'schedule' => $request->schedule ?? '',
             ]);
 
             return redirect()->back()->with(['success' => 'Konten Kontak Kami Berhasil Ditambahkan']);
-        } else {
-            $data = kontakKamiModel::find($request->id);
-            $data->contact = $request->contact;
-            $data->address = $request->address;
-            $data->schedule = $request->schedule;
-            $data->update();
-            return redirect()->back()->with(['success' => 'Konten Kontak Kami Berhasil Diperbarui']);
         }
+
+        $data->contact = $request->contact ?? '';
+        $data->address = $request->address ?? '';
+        $data->schedule = $request->schedule ?? '';
+        $data->save();
+
+        return redirect()->back()->with(['success' => 'Konten Kontak Kami Berhasil Diperbarui']);
     }
 
     /**

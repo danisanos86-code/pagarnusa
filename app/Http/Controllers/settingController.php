@@ -14,41 +14,63 @@ class settingController extends Controller
     {
         $link_youtube = embedLinkModel::where('jenis', 'youtube')->first();
         $link_wa = embedLinkModel::where('jenis', 'wa')->first();
-        return view('admin.embed_link', compact('link_youtube', 'link_wa'));
-    }
+        $link_pendaftaran_pn = embedLinkModel::where('jenis', 'pendaftaran_pn')->first();
+        $link_pendaftaran_ikt = embedLinkModel::where('jenis', 'pendaftaran_ikt')->first();
+        $link_maps = embedLinkModel::where('jenis', 'maps')->first();
 
+        return view('admin.embed_link', compact(
+            'link_youtube',
+            'link_wa',
+            'link_pendaftaran_pn',
+            'link_pendaftaran_ikt',
+            'link_maps'
+        ));
+    }
 
     public function embed_link_proccess(Request $request)
     {
-        if ($request->wa_id == null || $request->wa_id == '' || $request->youtube_id == null || $request->youtube_id == '') {
-            embedLinkModel::create([
-                'jenis' => 'wa',
-                'link'  => $request->link_wa,
-                'pesan'  => $request->pesan
-            ]);
+        embedLinkModel::updateOrCreate(
+            ['jenis' => 'wa'],
+            [
+                'link' => $request->link_wa ?? '',
+                'pesan' => $request->pesan ?? '',
+            ]
+        );
 
-            embedLinkModel::create([
-                'jenis' => 'youtube',
-                'link'  => $request->link_youtube,
-            ]);
-            return redirect()->route('embed_link')->with(['success' => 'Embed Link Berhasil Ditambahkan']);
-        } else {
-            $data_wa = embedLinkModel::find($request->wa_id);
-            $data_wa->jenis = 'wa';
-            $data_wa->link = $request->link_wa;
-            $data_wa->pesan = $request->pesan;
-            $data_wa->update();
+        embedLinkModel::updateOrCreate(
+            ['jenis' => 'youtube'],
+            [
+                'link' => $request->link_youtube ?? '',
+                'pesan' => null,
+            ]
+        );
 
+        embedLinkModel::updateOrCreate(
+            ['jenis' => 'pendaftaran_pn'],
+            [
+                'link' => $request->link_pendaftaran_pn ?? '',
+                'pesan' => $request->pesan_pendaftaran_pn ?? '',
+            ]
+        );
 
-            $data_youtube = embedLinkModel::find($request->youtube_id);
-            $data_youtube->jenis = 'youtube';
-            $data_youtube->link = $request->link_youtube;
-            $data_youtube->update();
+        embedLinkModel::updateOrCreate(
+            ['jenis' => 'pendaftaran_ikt'],
+            [
+                'link' => $request->link_pendaftaran_ikt ?? '',
+                'pesan' => $request->pesan_pendaftaran_ikt ?? '',
+            ]
+        );
 
-            return redirect()->route('embed_link')->with(['success' => 'Embed Link Berhasil Diperbarui']);
-        }
+        embedLinkModel::updateOrCreate(
+            ['jenis' => 'maps'],
+            [
+                'link' => $request->link_maps ?? '',
+                'pesan' => null,
+            ]
+        );
+
+        return redirect()->route('embed_link')->with(['success' => 'Pengaturan Embed Link & Pendaftaran Berhasil Disimpan']);
     }
-
 
     public function header()
     {
@@ -56,77 +78,62 @@ class settingController extends Controller
         return view('admin.header', compact('data'));
     }
 
-
     public function header_proccess(Request $request)
     {
-        if ($request->id == null || $request->id == '') {
+        $data = $request->id ? contentBerandaModel::find($request->id) : contentBerandaModel::first();
+
+        if (!$data) {
+            $fotoPath = 'assets/images/logo-pagar-nusa.png';
             if ($request->hasFile('foto')) {
                 $image = $request->file('foto');
                 $new_image = rand() . '.' . $image->getClientOriginalExtension();
                 $image->move(public_path('assets/images/beranda'), $new_image);
-
-                contentBerandaModel::create([
-                    'header' => $request->judul,
-                    'foto' => 'assets/images/beranda/' . $new_image,
-                    'content'  => $request->content
-                ]);
+                $fotoPath = 'assets/images/beranda/' . $new_image;
             }
+
+            contentBerandaModel::create([
+                'header' => $request->judul,
+                'foto' => $fotoPath,
+                'content' => $request->content ?? '',
+            ]);
 
             return redirect()->route('header')->with(['success' => 'Konten Header Berhasil Ditambahkan']);
-        } else {
-            $data = contentBerandaModel::find($request->id);
-            $data->header = $request->judul;
-            $data->content = $request->content;
-            if ($request->hasfile('foto')) {
-                $image = $request->file('foto');
-                $destination = $data->foto;
-                if (File::exists($destination)) {
-                    File::delete($destination);
-                }
-                $file_image = rand() . '.' . $image->getClientOriginalExtension();
-                $image->move(public_path('assets/images/beranda/'), $file_image);
-                $data->foto = 'assets/images/beranda/' . $file_image;
-            }
-            $data->update();
-            return redirect()->route('header')->with(['success' => 'Konten Header Berhasil Diperbarui']);
         }
-    }
 
+        $data->header = $request->judul;
+        $data->content = $request->content ?? '';
+        if ($request->hasFile('foto')) {
+            $image = $request->file('foto');
+            $destination = public_path($data->foto);
+            if ($data->foto && str_starts_with($data->foto, 'assets/images/beranda/') && File::exists($destination)) {
+                File::delete($destination);
+            }
+            $file_image = rand() . '.' . $image->getClientOriginalExtension();
+            $image->move(public_path('assets/images/beranda/'), $file_image);
+            $data->foto = 'assets/images/beranda/' . $file_image;
+        }
+        $data->save();
+
+        return redirect()->route('header')->with(['success' => 'Konten Header Berhasil Diperbarui']);
+    }
 
     public function visi_misi()
     {
-        $visi = visiMisiModel::where('jenis', 'visi')->first();
-        $misi = visiMisiModel::where('jenis', 'misi')->first();
-        return view('admin.visi_misi', compact('visi', 'misi'));
+        return redirect()->route('header');
     }
-
 
     public function visi_misi_proccess(Request $request)
     {
-        if ($request->visi_id == null || $request->visi_id == '' || $request->misi_id == null || $request->misi_id == '') {
-            visiMisiModel::create([
-                'jenis' => 'visi',
-                'visi_misi'  => $request->visi
-            ]);
+        visiMisiModel::updateOrCreate(
+            ['jenis' => 'visi'],
+            ['visi_misi' => $request->visi ?? '']
+        );
 
-            visiMisiModel::create([
-                'jenis' => 'misi',
-                'visi_misi'  => $request->misi
-            ]);
-            return redirect()->route('visi_misi')->with(['success' => 'Visi Misi Berhasil Ditambahkan']);
-        } else {
-            $data_visi = visiMisiModel::find($request->visi_id);
-            $data_visi->jenis = 'visi';
-            $data_visi->visi_misi = $request->visi;
-            $data_visi->update();
+        visiMisiModel::updateOrCreate(
+            ['jenis' => 'misi'],
+            ['visi_misi' => $request->misi ?? '']
+        );
 
-
-            $data_misi = visiMisiModel::find($request->misi_id);
-            $data_misi->jenis = 'misi';
-            $data_misi->visi_misi = $request->misi;
-            $data_misi->update();
-
-            return redirect()->route('visi_misi')->with(['success' => 'Visi Misi Berhasil Diperbarui']);
-        }
+        return redirect()->route('visi_misi')->with(['success' => 'Visi & Misi Berhasil Diperbarui']);
     }
 }
